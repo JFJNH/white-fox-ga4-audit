@@ -1,0 +1,8 @@
+node_modules/
+auth.json
+preview_config.json
+*.log
+preview_gtm*.js
+test_*.js
+inspect_*.js
+check_*.js

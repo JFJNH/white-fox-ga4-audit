@@ -1,0 +1,19 @@
+{
+  "name": "white-fox-ga4-tests",
+  "version": "1.0.0",
+  "description": "GA4 User ID and Event Verification Suite for White Fox Boutique",
+  "main": "index.js",
+  "scripts": {
+    "auth": "node record_auth.js",
+    "test:events": "node run_ga4_tests.js",
+    "test:comprehensive": "node test_all_34_events.js",
+    "test:watch": "node run_ga4_tests.js --interactive",
+    "preview": "node connect_tag_assistant.js",
+    "audit:login": "node live_login_and_audit.js",
+    "test:auto": "node login_then_test.js",
+    "test:all-streams": "node multi_stream_audit.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

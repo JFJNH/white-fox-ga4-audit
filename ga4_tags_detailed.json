@@ -1,0 +1,3119 @@
+[
+  {
+    "name": "GA4 Event - home page - shop by influencers click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - shop by influencers click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#fs-ambassadors .fs-ambassador__post, #fs-ambassadors .fs-ambassador__post *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - desktop footer nav click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - desktop footer nav click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-footer a, #shopify-section-footer a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Text}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "undefined"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - mini cart icon click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - mini cart icon click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".customer-links--cart, .customer-links--cart *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - collection page - product lists click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - collection page - product lists click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".product-card a, .product-card a *"
+              }
+            ]
+          },
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page URL}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/collections"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "ignore_case",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - white fox university click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - white fox university click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-165337355663e05846 a, #shopify-section-165337355663e05846 a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - product page - add to cart click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - product page - add to cart click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".product__add-to-cart, .product__add-to-cart *"
+              }
+            ]
+          },
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page URL}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/products"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "ignore_case",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - hero image click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - hero image click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-1619495760cdea1bea a, #shopify-section-1619495760cdea1bea a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - off sale click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - off sale click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-1658298349092b42fe a, #shopify-section-1658298349092b42fe a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - social media icons click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - social media icons click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".social-links a, .social-links a *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - featured category click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - featured category click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-1572396397694 a, #shopify-section-1572396397694 a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - restocked you need seciton click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - restocked you need seciton click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-57f289bf-84e3-4fe3-9e02-0d5a091b22a9 a, #shopify-section-57f289bf-84e3-4fe3-9e02-0d5a091b22a9 a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart page - checkout click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - cart page - checkout click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".cart_summary .button, .cart_summary .button *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart drawer - view bag click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - cart drawer - view bag click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#drawer_sidecart ._secondary, #drawer_sidecart ._secondary *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - product page  - recommended products click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - product page  - recommended products click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".collection_products_tiles a, .collection_products_tiles a *"
+              }
+            ]
+          },
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page URL}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/products"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "ignore_case",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - desktop main nav click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - desktop main nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".menu a, .menu a *"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Click - GA4 Event - navigation - submain nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".mega_menu_container a, .mega_menu_container a *, .mega_menu_container img"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - checkout page - add discount code bar click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - checkout page - add discount code bar click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#checkout_reduction_code, #checkout_reduction_code *"
+              }
+            ]
+          },
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page URL}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/checkouts"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "ignore_case",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - home page - featured collection click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - home page - featured collection click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#shopify-section-1572397052561 a, #shopify-section-1572397052561 a *"
+              }
+            ]
+          },
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Page Path}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - mobile main nav click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - mobile main nav click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".nav__dropdown a, .nav__dropdown a *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart drawer - checkout click",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - cart drawer - checkout click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#drawer_sidecart ._primary, #drawer_sidecart ._primary *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Homepage Banner Click",
+    "type": "gaawe",
+    "eventName": "banner_click",
+    "firingTriggers": [
+      {
+        "name": "Click - Homepage Banners",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{regex - Page Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "home"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Classes}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "banner"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{regex - banner click}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "Undefined Banner"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Homepage Banner Click (WEB Global)",
+    "type": "gaawe",
+    "eventName": "banner_click",
+    "firingTriggers": [
+      {
+        "name": "Click - Homepage Banners",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{regex - Page Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "home"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Classes}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "banner"
+              }
+            ]
+          },
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{regex - banner click}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "Undefined Banner"
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - desktop main nav click (WEB)",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - desktop main nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".menu a, .menu a *"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Click - GA4 Event - navigation - submain nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".mega_menu_container a, .mega_menu_container a *, .mega_menu_container img"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Custom (WEB)",
+    "type": "gaawe",
+    "eventName": "{{Event}}",
+    "firingTriggers": [
+      {
+        "name": "Event - GA4 Custom Event",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "^(upsell_click|dismiss_sidecart_upsell|new_customer_.*|main_entry_.*|additional_entry_.*|wishlist_board_create|wishlist_board_delete|wishlist_add|wishlist_remove|wishlist_move_to_board|wishlist_add_all)$"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Wishlist board (WEB Global)",
+    "type": "gaawe",
+    "eventName": "{{Event}}",
+    "firingTriggers": [
+      {
+        "name": "Event - Wishlist board Event",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "^(wishlist_board_create|wishlist_board_delete|wishlist_move_to_board|wishlist_add_all)$"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart drawer - checkout click (WEB Global)",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - cart drawer - checkout click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#drawer_sidecart ._primary, #drawer_sidecart ._primary *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart drawer - view bag click - (WEB Global)",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - cart drawer - view bag click",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "#drawer_sidecart ._secondary, #drawer_sidecart ._secondary *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - navigation - desktop main nav click (WEB Global)",
+    "type": "gaawe",
+    "eventName": "behavior",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - navigation - desktop main nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".menu a, .menu a *"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Click - GA4 Event - navigation - submain nav click",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".mega_menu_container a, .mega_menu_container a *, .mega_menu_container img"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "Google Tag - AW-837667827",
+    "type": "googtag",
+    "tagId": "AW-837667827",
+    "firingTriggers": [
+      {
+        "id": "2147479573"
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GT - Google Tag - G-N6VQ0NKG5B (Main)",
+    "type": "googtag",
+    "tagId": "G-N6VQ0NKG5B",
+    "configSettingsVariable": "{{GA4 Config Settings}}",
+    "firingTriggers": [
+      {
+        "id": "2147479573"
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GT - Google Tag - G-R02VV6JCH9 (WEB Global)",
+    "type": "googtag",
+    "tagId": "G-R02VV6JCH9",
+    "firingTriggers": [
+      {
+        "id": "2147479573"
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Payment Info",
+    "type": "gaawe",
+    "eventName": "add_payment_info",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - add_payment_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_payment_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Login",
+    "type": "gaawe",
+    "eventName": "login",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - login",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_login"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Purchase",
+    "type": "gaawe",
+    "eventName": "purchase",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - purchase",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_purchase"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Search",
+    "type": "gaawe",
+    "eventName": "search_results",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Item View",
+    "type": "gaawe",
+    "eventName": "view_item",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Email Subscribe",
+    "type": "gaawe",
+    "eventName": "email_signup",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - email",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "email"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Remove From Cart",
+    "type": "gaawe",
+    "eventName": "remove_from_cart",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - remove_from_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_remove_from_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Click Item From Collection Page",
+    "type": "gaawe",
+    "eventName": "select_item",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - select_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_select_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - View Cart",
+    "type": "gaawe",
+    "eventName": "view_cart",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - view_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Begin Checkout",
+    "type": "gaawe",
+    "eventName": "begin_checkout",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - begin_checkout",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_begin_checkout"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add to Cart",
+    "type": "gaawe",
+    "eventName": "add_to_cart",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - add_to_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_to_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - SMS Subscribe",
+    "type": "gaawe",
+    "eventName": "sms_signup",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - phone",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "phone"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Shipping Info",
+    "type": "gaawe",
+    "eventName": "add_shipping_info",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - add_shipping_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_shipping_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Sign Up For Account",
+    "type": "gaawe",
+    "eventName": "sign_up",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - sign_up",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_sign_up"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Collection View",
+    "type": "gaawe",
+    "eventName": "view_item_list",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item_list",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item_list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Login - 10588",
+    "type": "gaawe",
+    "eventName": "login",
+    "firingTriggers": [
+      {
+        "name": "Event - login",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_login"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Shipping Info - 10588",
+    "type": "gaawe",
+    "eventName": "add_shipping_info",
+    "firingTriggers": [
+      {
+        "name": "Event - add_shipping_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_shipping_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add to Cart - 10588",
+    "type": "gaawe",
+    "eventName": "add_to_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - add_to_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_to_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Collection View - 10588",
+    "type": "gaawe",
+    "eventName": "view_item_list",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item_list",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item_list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Search - 10588",
+    "type": "gaawe",
+    "eventName": "search_results",
+    "firingTriggers": [
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - View Cart - 10588",
+    "type": "gaawe",
+    "eventName": "view_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - view_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Base Tag Configuration - 10588",
+    "type": "googtag",
+    "tagId": "{{GA4 ID - 10588}}",
+    "configSettingsVariable": "{{GA4 Config Settings - 10588}}",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - user_data",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_user_data"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Sign Up For Account - 10588",
+    "type": "gaawe",
+    "eventName": "sign_up",
+    "firingTriggers": [
+      {
+        "name": "Event - sign_up",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_sign_up"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Begin Checkout - 10588",
+    "type": "gaawe",
+    "eventName": "begin_checkout",
+    "firingTriggers": [
+      {
+        "name": "Event - begin_checkout",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_begin_checkout"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - SMS Subscribe - 10588",
+    "type": "gaawe",
+    "eventName": "sms_signup",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - phone",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "phone"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Payment Info - 10588",
+    "type": "gaawe",
+    "eventName": "add_payment_info",
+    "firingTriggers": [
+      {
+        "name": "Event - add_payment_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_payment_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Email Subscribe - 10588",
+    "type": "gaawe",
+    "eventName": "email_signup",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - email",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "email"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Click Item From Collection Page - 10588",
+    "type": "gaawe",
+    "eventName": "select_item",
+    "firingTriggers": [
+      {
+        "name": "Event - select_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_select_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Purchase - 10588",
+    "type": "gaawe",
+    "eventName": "purchase",
+    "firingTriggers": [
+      {
+        "name": "Event - purchase",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_purchase"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Item View - 10588",
+    "type": "gaawe",
+    "eventName": "view_item",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Remove From Cart - 10588",
+    "type": "gaawe",
+    "eventName": "remove_from_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - remove_from_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_remove_from_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Login - 10589",
+    "type": "gaawe",
+    "eventName": "login",
+    "firingTriggers": [
+      {
+        "name": "Event - login",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_login"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Remove From Cart - 10589",
+    "type": "gaawe",
+    "eventName": "remove_from_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - remove_from_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_remove_from_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Item View - 10589",
+    "type": "gaawe",
+    "eventName": "view_item",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Purchase - 10589",
+    "type": "gaawe",
+    "eventName": "purchase",
+    "firingTriggers": [
+      {
+        "name": "Event - purchase",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_purchase"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Search - 10589",
+    "type": "gaawe",
+    "eventName": "search_results",
+    "firingTriggers": [
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Shipping Info - 10589",
+    "type": "gaawe",
+    "eventName": "add_shipping_info",
+    "firingTriggers": [
+      {
+        "name": "Event - add_shipping_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_shipping_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Collection View - 10589",
+    "type": "gaawe",
+    "eventName": "view_item_list",
+    "firingTriggers": [
+      {
+        "name": "Event - view_item_list",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_item_list"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Event - view_search_results",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_search_results"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - View Cart - 10589",
+    "type": "gaawe",
+    "eventName": "view_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - view_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_view_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Begin Checkout - 10589",
+    "type": "gaawe",
+    "eventName": "begin_checkout",
+    "firingTriggers": [
+      {
+        "name": "Event - begin_checkout",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_begin_checkout"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Sign Up For Account - 10589",
+    "type": "gaawe",
+    "eventName": "sign_up",
+    "firingTriggers": [
+      {
+        "name": "Event - sign_up",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_sign_up"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add to Cart - 10589",
+    "type": "gaawe",
+    "eventName": "add_to_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - add_to_cart",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_to_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Click Item From Collection Page - 10589",
+    "type": "gaawe",
+    "eventName": "select_item",
+    "firingTriggers": [
+      {
+        "name": "Event - select_item",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_select_item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Add Payment Info - 10589",
+    "type": "gaawe",
+    "eventName": "add_payment_info",
+    "firingTriggers": [
+      {
+        "name": "Event - add_payment_info",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_add_payment_info"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - SMS Subscribe - 10589",
+    "type": "gaawe",
+    "eventName": "sms_signup",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - phone",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "phone"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Email Subscribe - 10589",
+    "type": "gaawe",
+    "eventName": "email_signup",
+    "firingTriggers": [
+      {
+        "name": "Event - subscribe - email",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_subscribe"
+              }
+            ]
+          }
+        ],
+        "filter": [
+          {
+            "type": "CONTAINS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{dlv - Subscribe - Lead Type}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "email"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Base Tag Configuration - 10589",
+    "type": "googtag",
+    "tagId": "{{GA4 ID - 10589}}",
+    "configSettingsVariable": "{{GA4 Config Settings - 10589}}",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - user_data",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_user_data"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Click - cart - move to wishlist (GLOBAL)",
+    "type": "gaawe",
+    "eventName": "move_to_wishlist",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - move to wishlist",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "move_to_wishlist"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "Shoplift - GA4 Event",
+    "type": "gaawe",
+    "eventName": "experience_impression",
+    "firingTriggers": [
+      {
+        "name": "Shoplift - GA4 Event Trigger",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "experience_impression"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Checkout Upsell - Add to Cart",
+    "type": "gaawe",
+    "eventName": "checkout_upsell_add_to_cart",
+    "firingTriggers": [
+      {
+        "name": "Event - Checkout ATC Upsell",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "checkout_upsell_add_to_cart"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Giveaway (WEB Global)",
+    "type": "gaawe",
+    "eventName": "{{Event}}",
+    "firingTriggers": [
+      {
+        "name": "Event - Giveaway Custom Event",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "^(new_customer_.*|main_entry_.*|additional_entry_.*)$"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Wishlist (WEB Global)",
+    "type": "gaawe",
+    "eventName": "{{Event}}",
+    "firingTriggers": [
+      {
+        "name": "Event - Wishlist Custom Event",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "^(wishlist_add|wishlist_remove)$"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - cart - Dismiss upsell (WEB Global)",
+    "type": "gaawe",
+    "eventName": "{{Event}}",
+    "firingTriggers": [
+      {
+        "name": "Event - cart - Dismiss Upsell Event",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "MATCH_REGEX",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dismiss_sidecart_upsell"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Click Announcement Bar - 10589",
+    "type": "gaawe",
+    "eventName": "announcement_bar_click",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - announcement bar",
+        "type": "LINK_CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".announcement-bar a"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Carousel Upsells (WEB Global)",
+    "type": "gaawe",
+    "eventName": "upsell_click",
+    "firingTriggers": [
+      {
+        "name": "Event - GA4 carousel upsell Event",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ":is(nt-product-carousel-async, nt-product-carousel) :is(a[href*=\"/products/\"], nt-product-tile-quick-add, .nt_product_tile__quick_add), :is(nt-product-carousel-async, nt-product-carousel) :is(a[href*=\"/products/\"], nt-product-tile-quick-add, .nt_product_tile__quick_add) *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Event - Error toast message",
+    "type": "gaawe",
+    "eventName": "error_toast_message",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - Error toast message",
+        "type": "ELEMENT_VISIBILITY",
+        "filter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{cjs - error toast message}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "\"\""
+              },
+              {
+                "type": "BOOLEAN",
+                "key": "negate",
+                "value": "true"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Product - colour swatch - 10589",
+    "type": "gaawe",
+    "eventName": "colour_swatch",
+    "firingTriggers": [
+      {
+        "name": "Click - GA4 Event - colour swatch",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "nt-product-tile-swatches, nt-product-tile-swatches *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Bikini Upsells (WEB Global)",
+    "type": "gaawe",
+    "eventName": "upsell_click",
+    "firingTriggers": [
+      {
+        "name": "Event - GA4 bikini upsell Event",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".bikini_product_tile__wrapper, .bikini_product_tile__wrapper *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 Event - Sidecart pair upsell (WEB Global)",
+    "type": "gaawe",
+    "eventName": "upsell_click",
+    "firingTriggers": [
+      {
+        "name": "Event - GA4 sidecart pair upsell Event",
+        "type": "CLICK",
+        "filter": [
+          {
+            "type": "CSS_SELECTOR",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{Click Element}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": ".cart_item_upsell, .cart_item_upsell *"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  },
+  {
+    "name": "GA4 - Page View",
+    "type": "gaawe",
+    "eventName": "page_view",
+    "eventSettingsVariable": "{{GA4 Event Settings}}",
+    "firingTriggers": [
+      {
+        "name": "Event - user_data",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "dl_user_data"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "blockingTriggers": []
+  }
+]
