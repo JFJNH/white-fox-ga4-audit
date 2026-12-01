@@ -1,8 +1,7 @@
-node_modules/
-auth.json
-preview_config.json
-*.log
-preview_gtm*.js
-test_*.js
-inspect_*.js
-check_*.js
+# Ignore all files by default for public repo
+*
+
+# Allow only the static report and repository metadata
+!index.html
+!.gitignore
+!README.md
