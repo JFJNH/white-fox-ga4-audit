@@ -491,8 +491,8 @@
             <td><span class="event-name">select_item</span></td>
             <td><span class="code-pill">2,128,053</span></td>
             <td>GTM Custom Event</td>
-            <td><span class="status-badge status-legacy">&excl; THEME HOOK MISSING</span></td>
-            <td><span class="code-pill">Storefront doesn't push dl_select_item</span></td>
+            <td><span class="status-badge status-paused">&excl; NOT PUSHED</span></td>
+            <td><span class="code-pill">Event not pushed to dataLayer</span></td>
           </tr>
           <tr>
             <td>9</td>
@@ -628,7 +628,7 @@
         <button class="tab-btn active" onclick="filterTable('all')">All Events (34)</button>
         <button class="tab-btn" onclick="filterTable('pass')">Passing with User ID (19)</button>
         <button class="tab-btn" onclick="filterTable('issue')">Issues & Action Items (3)</button>
-        <button class="tab-btn" onclick="filterTable('legacy')">Legacy Theme Selectors (8)</button>
+        <button class="tab-btn" onclick="filterTable('legacy')">Inactive / Legacy Selectors (8)</button>
       </div>
       <input type="text" class="search-input" id="searchBox" placeholder="Search event or tag..." onkeyup="searchTable()">
     </div>
@@ -684,10 +684,10 @@
             </td>
             <td>Catalog & Browse</td>
             <td><span class="code-pill">Event - select_item (dl_select_item)</span></td>
-            <td><span class="code-pill" style="color: var(--warn);">THEME HOOK MISSING</span></td>
+            <td><span class="code-pill" style="color: var(--warn);">NOT PUSHED</span></td>
             <td><span class="code-pill">-</span></td>
-            <td><span class="status-badge status-legacy">&excl; THEME HOOK</span></td>
-            <td><span class="code-pill">Not pushed by theme</span></td>
+            <td><span class="status-badge status-paused">&excl; NOT PUSHED</span></td>
+            <td><span class="code-pill">Event not pushed to dataLayer</span></td>
           </tr>
 
           <!-- 4. View Item -->
@@ -1162,12 +1162,12 @@
 
       <div class="action-card" style="border-left: 4px solid var(--info);">
         <div class="action-header" style="color: var(--info);">
-          3. Restore Storefront Hook for select_item
+          3. Ensure Event dl_select_item is Pushed to dataLayer
         </div>
         <div class="action-desc">
-          Tag <strong>GA4 - Click Item From Collection Page</strong> requires event <code>dl_select_item</code>. When users click product tiles on the live collection page, the theme currently navigates without pushing this event.
+          Tag <strong>GA4 - Click Item From Collection Page</strong> triggers on custom event <code>dl_select_item</code>. When users click product tiles on collection pages, this event is currently not pushed to <code>window.dataLayer</code>.
           <br><br>
-          <strong>Fix</strong>: Add a click listener in the Shopify theme on <code>.nt_product_tile</code> to dispatch <code>dl_select_item</code> before page navigation.
+          <strong>Fix</strong>: Ensure <code>dataLayer.push({ event: 'dl_select_item', ecommerce: { click: { ... } } })</code> is executed upon collection item interaction.
         </div>
       </div>
     </div>
