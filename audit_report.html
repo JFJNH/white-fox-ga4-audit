@@ -254,7 +254,7 @@
       align-items: center;
       gap: 4px;
       transition: all 0.2s ease;
-      margin-top: 4px;
+      white-space: nowrap;
     }
 
     .btn-proof:hover {
@@ -267,7 +267,7 @@
       display: none;
       position: fixed;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(0, 0, 0, 0.85);
+      background: rgba(0, 0, 0, 0.88);
       z-index: 100000;
       justify-content: center;
       align-items: center;
@@ -278,13 +278,13 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 12px;
-      max-width: 1200px;
+      max-width: 1250px;
       width: 100%;
-      max-height: 90vh;
+      max-height: 92vh;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.7);
     }
 
     .modal-header {
@@ -322,7 +322,7 @@
       height: auto;
       border-radius: 8px;
       border: 1px solid var(--card-border);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
     }
 
     /* Section Styling */
@@ -403,7 +403,7 @@
       </div>
       <div class="metric-card">
         <div class="metric-label">Visual Proof Included</div>
-        <div class="metric-value" style="color: #38bdf8;">9 Proof Cards</div>
+        <div class="metric-value" style="color: #38bdf8;">14 Proof Cards</div>
         <div class="metric-desc">Page screenshots + live network overlay</div>
       </div>
       <div class="metric-card">
@@ -415,7 +415,7 @@
 
     <!-- Section 1: GA UI Screenshot Reconciliation -->
     <h2 class="section-title">
-      <span>GA4 UI Report Reconciliation (All 23 Events from Screenshot)</span>
+      <span>GA4 UI Report Reconciliation (All 23 Events from Screenshot_199.png)</span>
     </h2>
     <div class="table-wrapper">
       <table>
@@ -423,10 +423,10 @@
           <tr>
             <th>#</th>
             <th>GA4 Event Name</th>
-            <th>Event Volume (Screenshot)</th>
+            <th>Event Volume (GA UI)</th>
             <th>Classification</th>
             <th>Audit Status & User ID</th>
-            <th>Visual Network Proof</th>
+            <th>Visual Proof</th>
           </tr>
         </thead>
         <tbody>
@@ -491,8 +491,8 @@
             <td><span class="event-name">select_item</span></td>
             <td><span class="code-pill">2,128,053</span></td>
             <td>GTM Custom Event</td>
-            <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><span class="status-badge status-legacy">&excl; THEME HOOK MISSING</span></td>
+            <td><span class="code-pill">Storefront doesn't push dl_select_item</span></td>
           </tr>
           <tr>
             <td>9</td>
@@ -516,7 +516,7 @@
             <td><span class="code-pill">729,148</span></td>
             <td>Scroll Milestone</td>
             <td><span class="status-badge status-info">&bull; SCROLL MILESTONE</span></td>
-            <td><span class="code-pill">GTM Trigger</span></td>
+            <td><span class="code-pill">GTM Trigger (unattached)</span></td>
           </tr>
           <tr>
             <td>12</td>
@@ -524,7 +524,7 @@
             <td><span class="code-pill">686,628</span></td>
             <td>GTM Tag</td>
             <td><span class="status-badge status-fail">&cross; DEFECT: MISSING UID</span></td>
-            <td><span class="code-pill">Requires Fix</span></td>
+            <td><span class="code-pill">Tag lacks user_id mapping</span></td>
           </tr>
           <tr>
             <td>13</td>
@@ -548,7 +548,7 @@
             <td><span class="code-pill">425,547</span></td>
             <td>Scroll Milestone</td>
             <td><span class="status-badge status-info">&bull; SCROLL MILESTONE</span></td>
-            <td><span class="code-pill">GTM Trigger</span></td>
+            <td><span class="code-pill">GTM Trigger (unattached)</span></td>
           </tr>
           <tr>
             <td>16</td>
@@ -556,7 +556,7 @@
             <td><span class="code-pill">177,582</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-paused">&excl; PAUSED IN GTM</span></td>
-            <td><span class="code-pill">Tag 706 Paused</span></td>
+            <td><span class="code-pill">Tag 706 paused in GTM</span></td>
           </tr>
           <tr>
             <td>17</td>
@@ -564,7 +564,7 @@
             <td><span class="code-pill">170,068</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><button class="btn-proof" onclick="openModal('begin_checkout', 'screenshots/proof_begin_checkout.png')">📸 View Proof</button></td>
           </tr>
           <tr>
             <td>18</td>
@@ -572,7 +572,7 @@
             <td><span class="code-pill">94,603</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><button class="btn-proof" onclick="openModal('login', 'screenshots/proof_login.png')">📸 View Proof</button></td>
           </tr>
           <tr>
             <td>19</td>
@@ -580,7 +580,7 @@
             <td><span class="code-pill">94,375</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><button class="btn-proof" onclick="openModal('add_shipping_info', 'screenshots/proof_add_shipping_info.png')">📸 View Proof</button></td>
           </tr>
           <tr>
             <td>20</td>
@@ -596,7 +596,7 @@
             <td><span class="code-pill">69,093</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><button class="btn-proof" onclick="openModal('add_payment_info', 'screenshots/proof_add_payment_info.png')">📸 View Proof</button></td>
           </tr>
           <tr>
             <td>22</td>
@@ -604,7 +604,7 @@
             <td><span class="code-pill">31,340</span></td>
             <td>GTM Custom Event</td>
             <td><span class="status-badge status-pass">&check; PASS (uid: 31428170776636)</span></td>
-            <td><span class="code-pill">Verified</span></td>
+            <td><button class="btn-proof" onclick="openModal('email_signup', 'screenshots/proof_email_signup.png')">📸 View Proof</button></td>
           </tr>
           <tr>
             <td>23</td>
@@ -618,16 +618,16 @@
       </table>
     </div>
 
-    <!-- Section 2: Full GTM Catalog (34 Tags) -->
+    <!-- Section 2: Complete GTM Container Catalog -->
     <h2 class="section-title">
-      <span>Full GTM Catalog & On-Site Interaction Audit</span>
+      <span>Full GTM Container Tag Catalog (34 Tags)</span>
     </h2>
 
     <div class="controls">
       <div class="tabs">
         <button class="tab-btn active" onclick="filterTable('all')">All Events (34)</button>
         <button class="tab-btn" onclick="filterTable('pass')">Passing with User ID (19)</button>
-        <button class="tab-btn" onclick="filterTable('issue')">Issues & Action Items (2)</button>
+        <button class="tab-btn" onclick="filterTable('issue')">Issues & Action Items (3)</button>
         <button class="tab-btn" onclick="filterTable('legacy')">Legacy Theme Selectors (8)</button>
       </div>
       <input type="text" class="search-input" id="searchBox" placeholder="Search event or tag..." onkeyup="searchTable()">
@@ -677,17 +677,17 @@
           </tr>
 
           <!-- 3. Select Item -->
-          <tr data-status="pass">
+          <tr data-status="issue">
             <td>
               <div class="event-name">select_item</div>
               <div class="tag-title">GA4 - Click Item From Collection Page</div>
             </td>
             <td>Catalog & Browse</td>
             <td><span class="code-pill">Event - select_item (dl_select_item)</span></td>
-            <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
-            <td><span class="code-pill">false</span></td>
-            <td><span class="status-badge status-pass">&check; PASS</span></td>
+            <td><span class="code-pill" style="color: var(--warn);">THEME HOOK MISSING</span></td>
             <td><span class="code-pill">-</span></td>
+            <td><span class="status-badge status-legacy">&excl; THEME HOOK</span></td>
+            <td><span class="code-pill">Not pushed by theme</span></td>
           </tr>
 
           <!-- 4. View Item -->
@@ -757,7 +757,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('begin_checkout', 'screenshots/proof_begin_checkout.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 9. Add Shipping Info -->
@@ -771,7 +771,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('add_shipping_info', 'screenshots/proof_add_shipping_info.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 10. Add Payment Info -->
@@ -785,7 +785,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('add_payment_info', 'screenshots/proof_add_payment_info.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 11. Search Results -->
@@ -813,7 +813,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('login', 'screenshots/proof_login.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 13. Sign Up -->
@@ -827,7 +827,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('sign_up', 'screenshots/proof_sign_up.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 14. Email Subscribe -->
@@ -841,7 +841,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('email_signup', 'screenshots/proof_email_signup.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 15. SMS Subscribe -->
@@ -855,7 +855,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><button class="btn-proof" onclick="openModal('sms_signup', 'screenshots/proof_sms_signup.png')">📸 Proof</button></td>
           </tr>
 
           <!-- 16. Behavior - Mini Cart -->
@@ -897,7 +897,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">false</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><span class="code-pill">Verified</span></td>
           </tr>
 
           <!-- 19. Google Tag Handshake -->
@@ -911,7 +911,7 @@
             <td><span class="code-pill" style="color: var(--pass);">31428170776636</span></td>
             <td><span class="code-pill">-</span></td>
             <td><span class="status-badge status-pass">&check; PASS</span></td>
-            <td><span class="code-pill">-</span></td>
+            <td><span class="code-pill">Core Ping</span></td>
           </tr>
 
           <!-- 20. DEFECT: View Search Results -->
@@ -1162,12 +1162,12 @@
 
       <div class="action-card" style="border-left: 4px solid var(--info);">
         <div class="action-header" style="color: var(--info);">
-          3. Update Stale Homepage Section IDs
+          3. Restore Storefront Hook for select_item
         </div>
         <div class="action-desc">
-          Seven promotional click triggers target hardcoded Shopify section IDs (e.g., <code>#shopify-section-1619495760cdea1bea</code>) from older seasonal campaigns that no longer match the live DOM.
+          Tag <strong>GA4 - Click Item From Collection Page</strong> requires event <code>dl_select_item</code>. When users click product tiles on the live collection page, the theme currently navigates without pushing this event.
           <br><br>
-          <strong>Fix</strong>: Replace hardcoded section IDs with flexible semantic classes (e.g., <code>.hero-banner a</code>, <code>.featured-collection a</code>).
+          <strong>Fix</strong>: Add a click listener in the Shopify theme on <code>.nt_product_tile</code> to dispatch <code>dl_select_item</code> before page navigation.
         </div>
       </div>
     </div>
