@@ -1,7 +1,10 @@
 # Ignore all files by default for public repo
 *
 
-# Allow only the static report and repository metadata
+# Allow static report, screenshots, and repository metadata
 !index.html
+!audit_report.html
 !.gitignore
 !README.md
+!screenshots/
+!screenshots/*
